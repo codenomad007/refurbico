@@ -1,0 +1,204 @@
+> NODE_ENV=development nodemon --watch server --watch app --ext ts,tsx,js,json --exec "
+> NODE_ENV=development nodemon --watch server --watch app --ext ts,tsx,js,json --exec "tsx --require dotenv/config server/index.ts"
+
+[nodemon] 3.1.14
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): server/**/* app/**/*
+[nodemon] watching extensions: ts,tsx,js,json
+[nodemon] starting `tsx --require dotenv/config server/index.ts`
+[refurbico] listening on http://0.0.0.0:3000 (dev=true)
+ ○ Compiling / ...
+ ✓ Compiled / in 698ms (593 modules)
+ GET / 200 in 23367ms
+ ✓ Compiled in 46ms
+[nodemon] restarting due to changes...
+[nodemon] restarting due to changes...
+[nodemon] starting `tsx --require dotenv/config server/index.ts`
+[nodemon] restarting due to changes...
+[nodemon] starting `tsx --require dotenv/config server/index.ts`
+[nodemon] restarting due to changes...
+[nodemon] starting `tsx --require dotenv/config server/index.ts`
+[refurbico] listening on http://0.0.0.0:3000 (ue[refurbico] lestarting due to changes...
+[nodemon] starting `tsx --require dotenv/config server/index.ts`
+[refurbico] listening on http://0.0.0.0:3000 (dev=true)
+[nodemon] restarting due to changes...
+[nodemon] starting `tsx --require dotenv/config server/index.ts`
+[refurbico] listening on http://0.0.0.0:3000 (dev=true)
+ ○ Compiling / ...
+ ✓ Compiled / in 919ms (705 modules)
+ GET / 200 in 153523ms
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/r
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json',
+  page: '/'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1381ms (1051 modules)
+ ⨯ [Error: ENOENT: no suchtory, open '/Users/sid/Desktop/Apps/refurbico/r
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'
+}
+[Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refu
+[Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json',
+  page: '/'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/r
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'
+}
+[Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refu
+[Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/prerender-manifest.json'
+}
+ GET / 500 in 4952ms
+ GET / 500 in 331ms
+ ✓ Compiled in 232ms (391 modules)
+ ✓ Compiled in 124ms (391 modules)
+[nodemon] restarting due to changes...
+[nodemon] starting `tsx --require dotenv/config server/index.ts`
+[refurbico] listening on http://0.0.0.0:3000 (dev=true)
+ ○ Compiling / ...
+ ✓ Compiled / in 4.2s (720 modules)
+ ⨯ [Error: Cannot find module '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/se
+ ⨯ [Error: Cannot find module '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/middleware-manifest.json'
+Require stack:
+- /Users/sid/Desktopico/refurbico/node_modules/next/dist/server/next-server
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next-server.js
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/dev/next-de
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/dev/next-dev-server.js
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1833ms (1051 modules)
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/r
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/routes-manifest.json'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/routes-manifest.json'
+}
+[Error: Cannot find module '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/serve
+[Errot find module '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/middleware-manifest.json'
+Require stack:
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next-server
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next-server.js
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/dev/next-de
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/dev/next-dev-server.js
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/r
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/routes-manifest.json'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/routes-manifest.json'
+}
+[Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refu
+[Error: ENOENT: no such file or directory, open '/Ussid/Desktop/Apps/refurbico/refurbico/app/.next/routes-manifest.json'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/routes-manifest.json'
+}
+ GET / 500 in 9067ms
+ GET / 500 in 525ms
+ ✓ Compiled in 119ms (392 modules)
+[Error: ENOENT: no such file or directory, stat '/Users/sid/Desktop/Apps/refurbico/refu
+[Error: ENOENT: no such file or directory, stat '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache/webpack/server-development/0.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache/webpack/server-dev
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache/webpack/server-development/0.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/sid/Desk
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat '/Users/sid/Desktop/Apps/refurbico/ico/app/.next/cache/webpack/server-development/0.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache/webpack/server-dev
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache/webpack/server-development/0.pack.gz'
+}
+ ⨯ unhandledRejection:  [Error: ENOENT: no such file or directory, stat '/Users/sid/Des
+ ⨯ unhandledRejection:  [Error: ENOENT: no such file or directory, stat '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache/webpack/server-development/0.pack.gz'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache/webpack/server-dev
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache/webpack/server-development/0.pack.gz'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no su
+<w> [ack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/cache/webpack/server-development/0.pack.gz'
+ ✓ Compiled in 284ms (391 modules)
+ ✓ Compiled /_not-found in 415ms (960 modules)
+ ⨯ [Error: Cannot find module '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/se
+ ⨯ [Error: Cannot find module '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/middleware-manifest.json'
+Require stack:
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next-server
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next-server.js
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/dev/next-de
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/n/server/dev/next-dev-server.js
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ✓ Compiled /_error in 159ms (1056 modules)
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/r
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/pages/_document.js'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/pages/_document.j
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/pages/_document.js'
+}
+[Error: Cannot find module '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/serve
+[Error: Cannot find module '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/middleware-manifest.json'
+Require stack:
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/distr/next-server
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next-server.js
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/dev/next-de
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/dev/next-dev-server.js
+- /Users/sid/Desktop/Apps/refurbico/refurbico/node_modules/next/dist/server/next.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/r
+ ⨯ [Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/pages/_document.js'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/pages/_document.j
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/server/pages/_document.js'
+}
+[Error: ENOENT: no such file or directory, open '/Users/sid/Des/Apps/refurbico/refu
+[Error: ENOENT: no such file or directory, open '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/routes-manifest.json'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/sid/Desktop/Apps/refurbico/refurbico/app/.next/routes-manifest.json'
+}
+ GET / 500 in 757ms
+ GET / 500 in 39ms

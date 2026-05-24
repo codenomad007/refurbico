@@ -1,0 +1,11 @@
+{
+  "watch": ["server", "app"],
+  "ext": "ts,tsx,js,json",
+  "ignore": [
+    "node_modules/**",
+    "app/.next/**",
+    "app/node_modules/**",
+    "**/*.tsbuildinfo"
+  ],
+  "exec": "tsx --require dotenv/config server/index.ts"
+}
